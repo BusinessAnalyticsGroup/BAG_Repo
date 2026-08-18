@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_dataset_sample_data",
+  "source_file": "Dataset.sas",
+  "source_blob_sha": "1308882910b2a38788d95e73d1f83de928e5b15c",
+  "source_commit": "a78b724134e19b3c4fe882d6ab7b386caf13f881",
+  "notes": "Repo's sole script is a 4-line self-contained DATA step (SAMPLE_DATA; X=1; Y=1;) with no external data or macro dependencies. Reproduced byte-identical and appended a PROC PRINT so the run yields a visible listing to validate against; no substitution of data or paths was needed."
+}
